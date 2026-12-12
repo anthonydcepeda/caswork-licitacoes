@@ -1,19 +1,4 @@
 {
-  "00394502000144-1-014439/2026": {
-    "alertado_followup": false,
-    "data_publicacao": "2026-10-26T14:56:02",
-    "encerramento_proposta": "2026-11-03T12:00:00",
-    "link": "https://pncp.gov.br/app/editais/00394502000144/2026/14439",
-    "modalidade": "Dispensa",
-    "objeto": "Manutenção preventiva da subestação de energia elétrica (SE), dos seus quadros de distribuição e do do Grupo Gerador de emergência (Conforme relação de serviços do item 1.11, tabela 1 - Relação de serviços do Termo de Referência).",
-    "orgao": "COMANDO DA MARINHA",
-    "primeira_captura": "2026-11-09",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "RJ",
-    "valor_estimado": 25496.76
-  },
   "00444232000139-1-001381/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-10-22T11:47:44",
@@ -58,6 +43,51 @@
     ],
     "uf": "BA",
     "valor_estimado": 156784.74
+  },
+  "00489828000155-1-000819/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-01T17:15:15",
+    "encerramento_proposta": "2026-12-04T08:00:00",
+    "link": "https://pncp.gov.br/app/editais/00489828000155/2026/819",
+    "modalidade": "Dispensa",
+    "objeto": "Aquisição e instalação de 01 (um) Sistema de Energia Ininterrupta (SIE/nobreak), com potência nominal mínima de 15 kVA e potência ativa mínima de 13,5 kW, com entrada e saída em 220 Vac trifásico (3Φ + N + PE), 60 Hz e banco de baterias completo, compatível com o nobreak ofertado e dimensionado para a autonomia de, no mínimo, 15 minutos.",
+    "orgao": "MINISTERIO DA GESTAO E DA INOVACAO EM SERVICOS PUBLICOS",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Engenharia de instalação de BESS"
+    ],
+    "uf": "RJ",
+    "valor_estimado": 60495.32
+  },
+  "01619022000105-1-000067/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-11-26T14:55:42",
+    "encerramento_proposta": "2026-12-14T09:00:00",
+    "link": "https://pncp.gov.br/app/editais/01619022000105/2026/67",
+    "modalidade": "Pregão - Eletrônico",
+    "objeto": "Contratação de empresa especializada para o fornecimento e implantação de 01 (um) Sistema de Armazenamento de Energia por Baterias – BESS (Battery Energy Storage System), destinado à infraestrutura crítica do Data Center do Conselho Regional de Engenharia e Agronomia de Goiás – Crea-GO, compreendendo o fornecimento dos equipamentos e componentes necessários, transporte, instalação, montagem, interligações elétricas e de comunicação, configuração, parametrização, testes, comissionamento, treinamento, manutenção, garantia, adequações civis e serviços acessórios de engenharia necessários à implantação, projeto elétrico e documentos de responsabilidade técnica, de forma a assegurar a plena operacionalidade e integração da solução à infraestrutura elétrica existente, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
+    "orgao": "CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DE GOIAS",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Engenharia de instalação de BESS"
+    ],
+    "uf": "GO",
+    "valor_estimado": 155000.0
+  },
+  "04153748000185-1-000065/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-11-25T14:39:42",
+    "encerramento_proposta": "2026-12-17T09:59:00",
+    "link": "https://pncp.gov.br/app/editais/04153748000185/2026/65",
+    "modalidade": "Pregão - Eletrônico",
+    "objeto": "Contratação de empresa de engenharia especializada para execução de serviços de manutenção preventiva e corretiva nas Subestações de Energia da Procuradoria Geral de Justiça (PGJ/AM), compreendendo 01 (uma) subestação abrigada de 1000 kVA, 01 (uma) subestação blindada de 300 kVA e 01 (uma) subestação aérea de 112,5 kVA, incluindo elaboração de projeto de proteção secundária, fornecimento, substituição de equipamentos e comissionamento com a finalidade de sanar as irregularidades, falhas operacio",
+    "orgao": "PROCURADORIA GERAL DE JUSTICA DO ESTADO DO AMAZONAS",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "AM",
+    "valor_estimado": 0.0
   },
   "04407029000143-1-000055/2026": {
     "alertado_followup": false,
@@ -118,6 +148,36 @@
     "uf": "SP",
     "valor_estimado": 0.0
   },
+  "10559279000100-1-000086/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-01T10:19:59",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/10559279000100/2026/86",
+    "modalidade": "Dispensa",
+    "objeto": "AQUISIÇÃO DE TRANSFORMADOR DE POTÊNCIA DESTINADO À CAPTAÇÃO SÃO VICENTE, EM CATANDUVA - SP",
+    "orgao": "SUPERINTENDENCIA DE AGUA E ESGOTO DE CATANDUVA",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "SP",
+    "valor_estimado": 55200.0
+  },
+  "10764033000161-1-000038/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-11-30T10:31:31",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/10764033000161/2026/38",
+    "modalidade": "Dispensa",
+    "objeto": "Contratação emergencial de serviços na subestação de energia elétrica da sede · Exercício 2026",
+    "orgao": "CONSELHO REGIONAL DE MEDICINA DO ESTADO DA PARAIBA",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "PB",
+    "valor_estimado": 6216.67
+  },
   "12320017000105-1-000038/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-10-26T10:41:10",
@@ -133,23 +193,23 @@
     "uf": "SC",
     "valor_estimado": 15840.64
   },
-  "13183513000127-1-000201/2026": {
+  "13031547000104-1-000105/2026": {
     "alertado_followup": false,
-    "data_publicacao": "2026-10-23T00:00:59",
-    "encerramento_proposta": "2026-11-10T09:00:00",
-    "link": "https://pncp.gov.br/app/editais/13183513000127/2026/201",
+    "data_publicacao": "2026-12-01T04:00:12",
+    "encerramento_proposta": "2026-12-14T08:30:00",
+    "link": "https://pncp.gov.br/app/editais/13031547000104/2026/105",
     "modalidade": "Pregão - Eletrônico",
-    "objeto": "CONTRATAÇÃO DE SERVIÇO DE REFORMA DA SUBESTAÇÃO DE ENERGIA ELÉTRICA DO HOSPITAL MUNICIPAL GETÚLIO VARGAS, EM SAPUCAIA DO SUL/RS.",
-    "orgao": "FUNDACAO DE SAUDE SAPUCAIA DO SUL",
-    "primeira_captura": "2026-11-09",
+    "objeto": "Aquisição de 01 (uma) solução integrada de alimentação ininterrupta de energia – UPS/nobreak trifásico online de dupla conversão, com potência nominal mínima de 40 kVA e 36 kW, entrada e saída nativas em 220/127 V, 3F+N+T, 60 Hz, incluindo banco de baterias estacionárias VRLA-AGM dimensionado para autonomia mínima de 15 minutos nas condições estabelecidas no Termo de Referência, sistema de supervisão e diagnóstico do banco de baterias, interfaces de comunicação e gerenciamento, acessórios, transporte, instalação, parametrização, start-up, comissionamento, SAT,\norientação operacional, documentação, garantia integral on-site de 36 meses e assistência técnica, conforme condições e exigências estabelecidas no edital e seus anexos.",
+    "orgao": "FUNDACAO UNIVERSIDADE FEDERAL DE SERGIPE",
+    "primeira_captura": "2026-12-12",
     "segmentos": [
-      "Equipamento de subestação / cabine primária"
+      "Engenharia de instalação de BESS"
     ],
-    "uf": "RS",
-    "valor_estimado": 0.0
+    "uf": "SE",
+    "valor_estimado": 141704.67
   },
   "15126437000305-1-004422/2026": {
-    "alertado_followup": false,
+    "alertado_followup": true,
     "data_publicacao": "2026-10-27T04:00:32",
     "encerramento_proposta": "2026-12-18T09:00:00",
     "link": "https://pncp.gov.br/app/editais/15126437000305/2026/4422",
@@ -162,6 +222,21 @@
     ],
     "uf": "PB",
     "valor_estimado": 0.0
+  },
+  "15126437000305-1-004858/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-11-25T04:03:09",
+    "encerramento_proposta": "2026-12-16T09:00:00",
+    "link": "https://pncp.gov.br/app/editais/15126437000305/2026/4858",
+    "modalidade": "Pregão - Eletrônico",
+    "objeto": "Contratação de pessoa jurídica especializada para a execução de serviços de engenharia destinados à recuperação das fachadas das Unidades Hospitalares Santa Catarina e Dom Bosco, incluindo o Centro de Atenção Psicossocial (CAPS) e a Subestação de Energia situada na rotatória do HU-UFJF – Unidade Dom Bosco, da HU Brasil, unidade hospitalar Hospital Universitário da Universidade Federal de Juiz de Fora (HU-UFJF).",
+    "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "MG",
+    "valor_estimado": 2298710.14
   },
   "18291377000102-1-000155/2026": {
     "alertado_followup": false,
@@ -177,65 +252,6 @@
     ],
     "uf": "MG",
     "valor_estimado": 10957650.33
-  },
-  "27108141000189-1-000027/2026": {
-    "alertado_followup": true,
-    "data_publicacao": "2026-04-30T13:44:33",
-    "encerramento_proposta": "2026-11-11T08:00:00",
-    "link": "https://pncp.gov.br/app/editais/27108141000189/2026/27",
-    "modalidade": "Concorrência - Eletrônica",
-    "objeto": "CONTRATAÇÃO DE SERVIÇOS DE ENGENHARIA PARA CONTRATAÇÃO INTEGRADA DE PROJETO E CONSTRUÇÃO DE UMA SUBESTAÇÃO DE ENERGIA ELÉTRICA CLASSE 15KV",
-    "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
-    "primeira_captura": "2026-10-31",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "ES",
-    "valor_estimado": 1369904.06
-  },
-  "27108141000189-1-000081/2025": {
-    "alertado_followup": true,
-    "data_publicacao": "2026-08-12T13:02:21",
-    "encerramento_proposta": "2026-11-11T08:00:00",
-    "link": "https://pncp.gov.br/app/editais/27108141000189/2025/81",
-    "modalidade": "Concorrência - Eletrônica",
-    "objeto": "CONTRATAÇÃO DE SERVIÇOS DE ENGENHARIA PARA CONTRATAÇÃO INTEGRADA DE PROJETO E CONSTRUÇÃO DE UMA SUBESTAÇÃO DE ENERGIA ELÉTRICA CLASSE 15KV",
-    "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
-    "primeira_captura": "2026-10-31",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "ES",
-    "valor_estimado": 1369904.06
-  },
-  "28523215000106-1-000356/2026": {
-    "alertado_followup": true,
-    "encerramento_proposta": "2026-11-03T10:00:00",
-    "link": "https://pncp.gov.br/app/editais/28523215000106/2026/356",
-    "modalidade": "Pregão - Eletrônico",
-    "objeto": "Contratação de serviços de despacho aduaneiro, bem como o desembaraço alfandegário de mercadorias importadas de diversos países, inclusive aquelas recebidas em doação, em caráter definitivo ou não, com ou sem cobertura cambial e mercadorias exportadas em caráter não definitivo (exportação temporária) a diversos países para fins de manutenção e calibração, atuando em consonância com as disposições estabelecidas na legislação relativa a serviços de despachante aduaneiro, com a finalidade de viabilizar a execução\nde importações e exportações diretas pela UFF.",
-    "orgao": "UNIVERSIDADE FEDERAL FLUMINENSE",
-    "primeira_captura": "2026-10-26",
-    "segmentos": [
-      "Comércio exterior / logística internacional"
-    ],
-    "uf": "RJ",
-    "valor_estimado": 1023165.0
-  },
-  "30467039000184-1-000048/2026": {
-    "alertado_followup": false,
-    "data_publicacao": "2026-10-21T14:44:16",
-    "encerramento_proposta": "2026-11-10T13:00:00",
-    "link": "https://pncp.gov.br/app/editais/30467039000184/2026/48",
-    "modalidade": "Pregão - Eletrônico",
-    "objeto": "Contratação de empresa especializada para a prestação de serviços contínuos de manutenção preventiva e corretiva, com fornecimento e reposição de quaisquer componentes/peças novos e originais, da subestação de energia elétrica e seus equipamentos nos imóveis da Câmara Municipal do Rio de Janeiro.",
-    "orgao": "CAMARA MUNICIPAL DO RIO DE JANEIRO",
-    "primeira_captura": "2026-11-09",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "RJ",
-    "valor_estimado": 110576.88
   },
   "34028316000103-1-000146/2026": {
     "alertado_followup": false,
@@ -266,6 +282,21 @@
     ],
     "uf": "DF",
     "valor_estimado": 0.0
+  },
+  "34028316000103-1-000180/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-11-30T18:30:22",
+    "encerramento_proposta": "2027-02-05T09:00:00",
+    "link": "https://pncp.gov.br/app/editais/34028316000103/2026/180",
+    "modalidade": "Pregão - Eletrônico",
+    "objeto": "Prestação de Serviço para implantação de um Sistema de Armazenamento de Energia em Baterias (BESS) no Centro de Cartas e Encomendas dos Correios - CTCE CUIABÁ/MT\u000b, processada sob a forma de contratação semi-integrada. IMPORTANTE: ao registrar as propostas, atentar para o item 6.9 e seus subitens, sob pena de desclassificação. REGISTRAR VALOR TOTAL DO LOTE - SUGERIMOS MINUCIOSA LEITURA DO EDITAL E SEUS ANEXOS.",
+    "orgao": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Engenharia de instalação de BESS"
+    ],
+    "uf": "DF",
+    "valor_estimado": 2039106.36
   },
   "34040345000190-1-000029/2026": {
     "alertado_followup": true,
@@ -312,6 +343,21 @@
     "uf": "RJ",
     "valor_estimado": 0.0
   },
+  "43776491000170-1-000518/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-02T11:02:21",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/43776491000170/2026/518",
+    "modalidade": "Dispensa",
+    "objeto": "Realizar a inspeção física e funcional do quadro de distribuição de energia elétrica do sistema de exaustão; verificar as condições do cabeamento elétrico responsável pela operação do sistema de exaustão da sala 17; instalar comando elétrico independente para o acionamento do sistema de insuflamento de ar da sala 17 incluindo o fornecimento e a instalação dos componentes necessários.",
+    "orgao": "(UO) ESP-CETESB-CIA AMBIENTAL DO EST.DE SP",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "SP",
+    "valor_estimado": 25000.0
+  },
   "45743580000145-1-000128/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-11-10T15:10:50",
@@ -356,21 +402,6 @@
     ],
     "uf": "SP",
     "valor_estimado": 22282.85
-  },
-  "48031918000124-1-002923/2026": {
-    "alertado_followup": true,
-    "data_publicacao": "2026-10-19T10:21:30",
-    "encerramento_proposta": "2026-11-05T09:00:00",
-    "link": "https://pncp.gov.br/app/editais/48031918000124/2026/2923",
-    "modalidade": "Pregão - Eletrônico",
-    "objeto": "Contratação de empresa especializada para serviços de manutenção corretiva e preventiva da cabine primária, com a substituição de transformador pedestal de 225 kVA, a serem executados na sede do IEAMar/UNESP.",
-    "orgao": "UNIVERSIDADE ESTADUAL PAULISTA JULIO DE MESQUITA FILHO",
-    "primeira_captura": "2026-10-31",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "SP",
-    "valor_estimado": 111598.16
   },
   "48031918000124-1-003132/2026": {
     "alertado_followup": false,
@@ -417,6 +448,21 @@
     "uf": "SP",
     "valor_estimado": 234262.5
   },
+  "51174001000193-1-000386/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-11-26T11:00:35",
+    "encerramento_proposta": "2027-01-18T11:00:00",
+    "link": "https://pncp.gov.br/app/editais/51174001000193/2026/386",
+    "modalidade": "Pregão - Eletrônico",
+    "objeto": "Contratação de empresa especializada para o fornecimento e instalação de sistema de ventilação e exaustão da cabine primária, incluindo toda a infraestrutura elétrica, civil e hidráulica necessária para o perfeito funcionamento do sistema, no prédio do Fórum Criminal da Comarca de São José do Rio Preto, situado na Rua Marechal Deodoro da Fonseca, nº 3.036 – Centro, São José do Rio Preto/SP, que constituem um Lote Único",
+    "orgao": "SAO PAULO TRIBUNAL DE JUSTICA",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "SP",
+    "valor_estimado": 45993.51
+  },
   "51213049000163-1-000050/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-11-12T12:19:20",
@@ -431,6 +477,36 @@
     ],
     "uf": "SP",
     "valor_estimado": 7937.6
+  },
+  "51619104000110-1-000167/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-08T15:22:37",
+    "encerramento_proposta": "2026-12-16T09:00:00",
+    "link": "https://pncp.gov.br/app/editais/51619104000110/2026/167",
+    "modalidade": "Pregão - Eletrônico",
+    "objeto": "Sistema de Energia Ininterrupta (UPS/Nobreak) de 20 kVA / 20 kW, trifásico (3:3), on-line dupla conversão, formato Rack 19\", com banco de baterias externo, placa de gerenciamento de rede e serviços de desinstalação do conjunto existente, instalação física, interligação elétrica, comissionamento (startup) e treinamento operacional básico, para atender às necessidades da Sala Operacional do Datacenter Principal do Núcleo Corporativo de TI (NCTI) do Departamento de Ciência e Tecnologia Aeroespacial",
+    "orgao": "FUNDACAO DE CIENCIA APLICACOES E TECNOLOGIA ESPACIAIS",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Engenharia de instalação de BESS"
+    ],
+    "uf": "SP",
+    "valor_estimado": 95000.0
+  },
+  "54675103000180-1-000156/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-04T09:51:45",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/54675103000180/2026/156",
+    "modalidade": "Dispensa",
+    "objeto": "Contratação de empresa especializada para o fornecimento de 02 (dois) kits de fusíveis para Transformador de Potencial (TP) destinados à cabine primária da Fundação, com a finalidade de manter itens de reserva disponíveis para substituição imediata, sempre que necessário, garantindo maior agilidade no atendimento a eventuais ocorrências, conforme DFD, Estudo Técnico Preliminar e Termo de Referência.",
+    "orgao": "FIEC FUNDACAO INDAIATUBANA DE EDUCACAO E CULTURA",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "SP",
+    "valor_estimado": 2143.34
   },
   "59052316000170-1-000033/2026": {
     "alertado_followup": false,
@@ -462,6 +538,21 @@
     "uf": "DF",
     "valor_estimado": 845572.43
   },
+  "62624580000145-1-000224/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-04T09:22:47",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/62624580000145/2026/224",
+    "modalidade": "Dispensa",
+    "objeto": "PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÕES PREVENTIDAS DA CABINE PRIMÁRIA E DO SISTEMA DE PROTEÇÃO CONTRA DESCARGAS ATMOSFÉRICAS (SPDA)",
+    "orgao": "CONSELHO REGIONAL DE QUIMICA IV REGIAO",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "SP",
+    "valor_estimado": 13500.0
+  },
   "62655246000159-1-000064/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-11-03T12:06:54",
@@ -492,6 +583,51 @@
     "uf": "AC",
     "valor_estimado": 0.32
   },
+  "64037815000128-1-000431/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-03T10:20:44",
+    "encerramento_proposta": "2026-12-09T08:59:00",
+    "link": "https://pncp.gov.br/app/editais/64037815000128/2026/431",
+    "modalidade": "Dispensa",
+    "objeto": "Contratação de empresa especializada para a LOCAÇÃO de camarins em estrutura octanorme, com piso, forro, iluminação e ar-condicionado, incluindo montagem, instalação, operação durante o evento e remoção completa, bem como a locação de 01 (um) quadro de distribuição de energia com proteção, para atendimento dos shows da cantora Juliana Valiati e do cantor Alexandre Pires, nos dias 18 e 19 de dezembro de 2026, no Centro de Eventos Talvani Bernardo, no Município de Cajati/SP, conforme especificaçõe",
+    "orgao": "MUNICIPIO DE CAJATI",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "SP",
+    "valor_estimado": 28900.0
+  },
+  "64037815000128-1-000432/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-03T10:39:18",
+    "encerramento_proposta": "2026-12-09T08:59:00",
+    "link": "https://pncp.gov.br/app/editais/64037815000128/2026/432",
+    "modalidade": "Dispensa",
+    "objeto": "Contratação de empresa especializada para a LOCAÇÃO de camarins em estrutura octanorme, com piso, forro, iluminação e ar-condicionado, incluindo montagem, instalação, operação durante o evento e remoção completa, bem como a locação de 01 (um) quadro de distribuição de energia com proteção, para atendimento dos shows da cantora Juliana Valiati e do cantor Alexandre Pires, nos dias 18 e 19 de dezembro de 2026, no Centro de Eventos Talvani Bernardo, no Município de Cajati/SP.",
+    "orgao": "MUNICIPIO DE CAJATI",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "SP",
+    "valor_estimado": 28900.0
+  },
+  "70946009000175-1-000477/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-11-30T13:04:48",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/70946009000175/2026/477",
+    "modalidade": "Dispensa",
+    "objeto": "Contratacao de empresa especializada na prestacao de servicos de manutencao corretiva  com fornecimento de mao de obra tecnica especializada  materiais  componentes  equipamentos e logistica necessarios a execucao dos servicos em 01  um  Posto Primario  Cabine Primaria  de 225 kVA  localizado nas dependencias do Centro Cultural Brasital  sob responsabilidade do Departamento de Turismo e Cultura do Municipio de Sao Roque.",
+    "orgao": "MUNICIPIO DE SAO ROQUE",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "SP",
+    "valor_estimado": 33800.0
+  },
   "75234757000149-1-001860/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-10-19T14:10:10",
@@ -507,21 +643,6 @@
     "uf": "PR",
     "valor_estimado": 2250.0
   },
-  "75741363000187-1-000065/2026": {
-    "alertado_followup": true,
-    "data_publicacao": "2026-10-21T16:02:45",
-    "encerramento_proposta": "2026-11-10T08:30:00",
-    "link": "https://pncp.gov.br/app/editais/75741363000187/2026/65",
-    "modalidade": "Concorrência - Eletrônica",
-    "objeto": "Contratação de empresa especializada para a execução de obra de substituição integral do sistema elétrico da Escola Municipal Emílio Ribas, compreendendo o fornecimento de materiais, equipamentos, mão de obra, ferramentas e demais recursos necessários à execução completa dos serviços, incluindo a implantação de nova subestação de energia elétrica, sua interligação com a edificação e a adequação e modernização de toda a infraestrutura elétrica existente, conforme projeto, com execução no prazo de",
-    "orgao": "MUNICIPIO DE JARDIM ALEGRE",
-    "primeira_captura": "2026-10-31",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "PR",
-    "valor_estimado": 416298.8
-  },
   "77996312000121-1-000312/2026": {
     "alertado_followup": false,
     "encerramento_proposta": null,
@@ -536,50 +657,20 @@
     "uf": "PR",
     "valor_estimado": 3000.0
   },
-  "87592861000194-1-000441/2026": {
-    "alertado_followup": true,
-    "data_publicacao": "2026-10-17T08:32:03",
-    "encerramento_proposta": "2026-11-09T08:50:00",
-    "link": "https://pncp.gov.br/app/editais/87592861000194/2026/441",
+  "83891283000136-1-001373/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-07T18:40:30",
+    "encerramento_proposta": "2027-01-27T14:00:00",
+    "link": "https://pncp.gov.br/app/editais/83891283000136/2026/1373",
     "modalidade": "Concorrência - Eletrônica",
-    "objeto": "Contratação de empresa do ramo da construção civil para execução de serviços de RETROFIT DA PREFEITURA MUNICIPAL DE SOBRADINHO-RS. O retrofit compreendera serviços de implantação de nova subestação de energia, melhorias na rede de instalação elétrica da edificação, implantação de sistema de geração fotovoltaica, substituição de esquadrias, cobertura e pintura total da edificação.",
-    "orgao": "MUNICIPIO DE SOBRADINHO",
-    "primeira_captura": "2026-10-31",
+    "objeto": "CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE SUBESTAÇÃO ABRIGADA DE ENERGIA ELÉTRICA  NA UDESC OESTE  (UNIDADE PINHALZINHO/SC)   –   COM FORNECIMENTO DE MATERIAL",
+    "orgao": "FUNDACAO UNIVERSIDADE DO ESTADO DE SC UDESC",
+    "primeira_captura": "2026-12-12",
     "segmentos": [
       "Equipamento de subestação / cabine primária"
     ],
-    "uf": "RS",
-    "valor_estimado": 3540230.98
-  },
-  "88768080000170-1-000608/2026": {
-    "alertado_followup": true,
-    "data_publicacao": "2026-10-23T11:34:50",
-    "encerramento_proposta": "2026-11-10T08:00:00",
-    "link": "https://pncp.gov.br/app/editais/88768080000170/2026/608",
-    "modalidade": "Concorrência - Eletrônica",
-    "objeto": "CONTRATACAO DE EMPRESA ESPECIALIZADA NA AREA DE ENGENHARIA ELETRICA  EM REGIME DE EMPREITADA GLOBAL  MATERIAL E MAO DE OBRA  PARA EXECUCAO DE SUBESTACAO DE ENERGIA  COM TRANSFORMADOR INSTALADO EM POSTE E MEDICAO INDIRETA EM BAIXA TENSAO  PARA  CENTRO EDUCACIONAL  CULTURAL E ESPORTIVO DE SAO GABRIEL  LOCALIZADO NA RUA BOAVENTURA SILVA  S N   SAO GABRIEL  RS  CONFORME ESPECIFICACOES TECNICAS  MEMORIAL DESCRITIVO  PLANILHA ORCAMENTARIA  CRONOGRAMA FISICO FINANCEIRO E PLANILHA BDI  PROJETOS  ART PROJETO N  14196778  E ART N  14592786 EM ANEXO",
-    "orgao": "MUNICIPIO DE SAO GABRIEL",
-    "primeira_captura": "2026-10-31",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "RS",
-    "valor_estimado": 131930.65
-  },
-  "88768080000170-1-000609/2026": {
-    "alertado_followup": true,
-    "data_publicacao": "2026-10-23T11:43:25",
-    "encerramento_proposta": "2026-11-10T08:00:00",
-    "link": "https://pncp.gov.br/app/editais/88768080000170/2026/609",
-    "modalidade": "Concorrência - Eletrônica",
-    "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA ÁREA DE ENGENHARIA ELÉTRICA, EM REGIME DE EMPREITADA GLOBAL, MATERIAL E MÃO DE OBRA, PARA EXECUÇÃO DE SUBESTAÇÃO DE ENERGIA, COM TRANSFORMADOR INSTALADO EM POSTE E MEDIÇÃO INDIRETA EM BAIXA TENSÃO, PARA  CENTRO EDUCACIONAL, CULTURAL E ESPORTIVO DE SÃO GABRIEL, LOCALIZADO NA RUA BOAVENTURA SILVA, S/Nº, SÃO GABRIEL, RS, CONFORME ESPECIFICAÇÕES TÉCNICAS, MEMORIAL DESCRITIVO, PLANILHA ORÇAMENTÁRIA, CRONOGRAMA FÍSICO FINANCEIRO E PLANILHA BDI, PROJETOS, ART PROJETO Nº 14196778, E ART Nº 14592786 EM ANEXO",
-    "orgao": "MUNICIPIO DE SAO GABRIEL",
-    "primeira_captura": "2026-10-31",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "RS",
-    "valor_estimado": 131930.65
+    "uf": "SC",
+    "valor_estimado": 2227860.34
   },
   "94187358000119-1-000200/2026": {
     "alertado_followup": false,
@@ -590,6 +681,21 @@
     "objeto": "[Portal de Compras Públicas] - Constitui objeto da presente licitação a execução, em regime de empreitada global, construção e instalação de uma subestação de energia elétrica de 112,5 kVA, com fornecimento integral de materiais, equipamentos, acessórios, ferramentas e mão de obra necessários à completa execução dos serviços, no imóvel localizado na Rua Madre Techilda, nº 154, Centro, no Município de São José do Inhacorá/RS.",
     "orgao": "MUNICIPIO DE SAO JOSE DO INHACORA",
     "primeira_captura": "2026-11-21",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "RS",
+    "valor_estimado": 112481.04
+  },
+  "94187358000119-1-000207/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-11-30T03:10:09",
+    "encerramento_proposta": "2026-12-23T08:30:00",
+    "link": "https://pncp.gov.br/app/editais/94187358000119/2026/207",
+    "modalidade": "Concorrência - Eletrônica",
+    "objeto": "Constitui objeto da presente licitação a execução, em regime de empreitada global, construção e instalação de uma subestação de energia elétrica de 112,5 kVA, com fornecimento integral de materiais, equipamentos, acessórios, ferramentas e mão de obra necessários à completa execução dos serviços, no imóvel localizado na Rua Madre Techilda, nº 154, Centro, no Município de São José do Inhacorá/RS.",
+    "orgao": "MUNICIPIO DE SAO JOSE DO INHACORA",
+    "primeira_captura": "2026-12-12",
     "segmentos": [
       "Equipamento de subestação / cabine primária"
     ],
@@ -655,5 +761,20 @@
     ],
     "uf": "SP",
     "valor_estimado": 10855.0
+  },
+  "96291141000180-1-008464/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-03T13:55:47",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/96291141000180/2026/8464",
+    "modalidade": "Dispensa",
+    "objeto": "Trata-se de informação do Núcleo de Infraestrutura (0130346923) sobre interrupção no fornecimento de energia elétrica na Penitenciária I de Serra Azul, que atingiu seis residências oficiais e a Subportaria do Complexo Penal, causada por curto-circuito em cabeamento subterrâneo externo à cabine primária enquanto a empresa \"SISTEL\" executava os serviços de manutenção preventiva contratados, fato este superveniente e alheio à execução contratual conforme constatado pelo referido Núcleo.",
+    "orgao": "SAO PAULO SECRETARIA DA ADMINISTRACAO PENITENCIARIA",
+    "primeira_captura": "2026-12-12",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "SP",
+    "valor_estimado": 2961.9
   }
 }
