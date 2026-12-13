@@ -60,7 +60,7 @@
     "valor_estimado": 60495.32
   },
   "01619022000105-1-000067/2026": {
-    "alertado_followup": false,
+    "alertado_followup": true,
     "data_publicacao": "2026-11-26T14:55:42",
     "encerramento_proposta": "2026-12-14T09:00:00",
     "link": "https://pncp.gov.br/app/editais/01619022000105/2026/67",
@@ -75,7 +75,7 @@
     "valor_estimado": 155000.0
   },
   "04153748000185-1-000065/2026": {
-    "alertado_followup": false,
+    "alertado_followup": true,
     "data_publicacao": "2026-11-25T14:39:42",
     "encerramento_proposta": "2026-12-17T09:59:00",
     "link": "https://pncp.gov.br/app/editais/04153748000185/2026/65",
@@ -194,7 +194,7 @@
     "valor_estimado": 15840.64
   },
   "13031547000104-1-000105/2026": {
-    "alertado_followup": false,
+    "alertado_followup": true,
     "data_publicacao": "2026-12-01T04:00:12",
     "encerramento_proposta": "2026-12-14T08:30:00",
     "link": "https://pncp.gov.br/app/editais/13031547000104/2026/105",
@@ -224,7 +224,7 @@
     "valor_estimado": 0.0
   },
   "15126437000305-1-004858/2026": {
-    "alertado_followup": false,
+    "alertado_followup": true,
     "data_publicacao": "2026-11-25T04:03:09",
     "encerramento_proposta": "2026-12-16T09:00:00",
     "link": "https://pncp.gov.br/app/editais/15126437000305/2026/4858",
@@ -479,7 +479,7 @@
     "valor_estimado": 7937.6
   },
   "51619104000110-1-000167/2026": {
-    "alertado_followup": false,
+    "alertado_followup": true,
     "data_publicacao": "2026-12-08T15:22:37",
     "encerramento_proposta": "2026-12-16T09:00:00",
     "link": "https://pncp.gov.br/app/editais/51619104000110/2026/167",
