@@ -358,20 +358,20 @@
     "uf": "SP",
     "valor_estimado": 25000.0
   },
-  "45743580000145-1-000128/2026": {
+  "46377800000127-1-000058/2027": {
     "alertado_followup": false,
-    "data_publicacao": "2026-11-10T15:10:50",
-    "encerramento_proposta": "2026-11-13T18:00:00",
-    "link": "https://pncp.gov.br/app/editais/45743580000145/2026/128",
-    "modalidade": "Dispensa",
-    "objeto": "DISPENSABILIDADE 78/2026 - CONTRATAÇÃO DE EMPRESA PARA PROJETO E EXECUÇÃO DE IMPERMEABILIZAÇÃO DE LAJE ATRAVÉS DE APLICAÇÃO DE MANTA ASFÁLTICA PARA CESSAR VAZAMENTOS INTERNOS NA CABINE PRIMÁRIA",
-    "orgao": "SAAE - SANEAMENTO AMBIENTAL DE ATIBAIA",
-    "primeira_captura": "2026-11-21",
+    "data_publicacao": "2026-12-17T13:53:52",
+    "encerramento_proposta": "2027-01-13T09:59:00",
+    "link": "https://pncp.gov.br/app/editais/46377800000127/2027/58",
+    "modalidade": "Pregão - Eletrônico",
+    "objeto": "Aquisição de 120 (cento e vinte) baterias estacionárias seladas, do tipo VRLA, de 12 V e 9 Ah, com os serviços necessários à substituição das baterias atualmente instaladas, à instalação das novas unidades e ao adequado funcionamento do banco de baterias do sistema de alimentação ininterrupta (UPS), marca Vertiv, modelo Liebert ITA2, de 20 kVA, 380/380,  instalado no Data Center do CONTRATANTE",
+    "orgao": "SAO PAULO SECRETARIA DA SEGURANCA PUBLICA",
+    "primeira_captura": "2026-12-17",
     "segmentos": [
-      "Equipamento de subestação / cabine primária"
+      "Engenharia de instalação de BESS"
     ],
     "uf": "SP",
-    "valor_estimado": 20563.5
+    "valor_estimado": 44470.8
   },
   "46377800000127-1-004643/2026": {
     "alertado_followup": false,
@@ -568,21 +568,6 @@
     "uf": "SP",
     "valor_estimado": 18022751.38
   },
-  "63606479000124-1-000632/2026": {
-    "alertado_followup": false,
-    "data_publicacao": "2026-11-10T10:41:08",
-    "encerramento_proposta": "2026-11-13T16:00:00",
-    "link": "https://pncp.gov.br/app/editais/63606479000124/2026/632",
-    "modalidade": "Dispensa",
-    "objeto": "Aquisição, com instalação, de 32 (trinta e duas) baterias seladas VRLA 12 V/18 AH, destinadas à substituição do banco de baterias internas dos 2 (dois) nobreaks de 10 kVA que atendem ao Centro de Processamento de Dados (CPD), por meio da Secretaria de Estado de Justiça e Segurança Pública - SEJUSP/AC.",
-    "orgao": "ESTADO DO ACRE",
-    "primeira_captura": "2026-11-21",
-    "segmentos": [
-      "Engenharia de instalação de BESS"
-    ],
-    "uf": "AC",
-    "valor_estimado": 0.32
-  },
   "64037815000128-1-000431/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-12-03T10:20:44",
@@ -657,6 +642,21 @@
     "uf": "PR",
     "valor_estimado": 3000.0
   },
+  "78318359000107-1-000151/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-04T15:50:05",
+    "encerramento_proposta": "2026-12-04T09:00:00",
+    "link": "https://pncp.gov.br/app/editais/78318359000107/2026/151",
+    "modalidade": "Dispensa",
+    "objeto": "Contratação de empresa especializada para prestação de serviços de manutenção e adequação do quadro de distribuição de energia da UBS Romildo Rossato, incluindo o fornecimento de materiais, mão de obra equipamentos, ferramentas, transporte e demais insumos necessários à completa execução dos serviços",
+    "orgao": "SERVICO MUNICIPAL DE SAUDE",
+    "primeira_captura": "2026-12-17",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "PR",
+    "valor_estimado": 19066.0
+  },
   "83891283000136-1-001373/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-12-07T18:40:30",
@@ -688,7 +688,7 @@
     "valor_estimado": 112481.04
   },
   "94187358000119-1-000207/2026": {
-    "alertado_followup": false,
+    "alertado_followup": true,
     "data_publicacao": "2026-11-30T03:10:09",
     "encerramento_proposta": "2026-12-23T08:30:00",
     "link": "https://pncp.gov.br/app/editais/94187358000119/2026/207",
