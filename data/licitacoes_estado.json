@@ -14,21 +14,6 @@
     "uf": "DF",
     "valor_estimado": 2322.0
   },
-  "00444232000139-1-001399/2026": {
-    "alertado_followup": false,
-    "data_publicacao": "2026-10-23T04:00:13",
-    "encerramento_proposta": "2026-11-17T09:00:00",
-    "link": "https://pncp.gov.br/app/editais/00444232000139/2026/1399",
-    "modalidade": "Pregão - Eletrônico",
-    "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS CONTINUADOS DE DESPACHO E DESEMBARAÇO ADUANEIRO DE COMERCIO EXTERIOR",
-    "orgao": "INDUSTRIA DE MATERIAL BELICO DO BRASIL IMBEL",
-    "primeira_captura": "2026-11-09",
-    "segmentos": [
-      "Comércio exterior / logística internacional"
-    ],
-    "uf": "MG",
-    "valor_estimado": 500000.0
-  },
   "00489828000155-1-000003/2027": {
     "alertado_followup": false,
     "data_publicacao": "2026-11-06T04:00:28",
@@ -73,6 +58,21 @@
     ],
     "uf": "GO",
     "valor_estimado": 155000.0
+  },
+  "01786078000146-1-000080/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-08T15:14:22",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/01786078000146/2026/80",
+    "modalidade": "Dispensa",
+    "objeto": "Aquisição de 1 (um) sistema de nobreak (UPS) de grande porte com capacidade de no mínimo 80 kVA / 80 kW, incluindo o fornecimento de equipamentos novos, banco de baterias de chumbo-ácido reguladas por válvula (VRLA), serviços especializados de instalação, configuração, comissionamento, garantia integral e suporte técnico on-site",
+    "orgao": "TOCANTINS PROCURADORIA GERAL DA JUSTICA",
+    "primeira_captura": "2026-12-18",
+    "segmentos": [
+      "Engenharia de instalação de BESS"
+    ],
+    "uf": "TO",
+    "valor_estimado": 171195.0
   },
   "04153748000185-1-000065/2026": {
     "alertado_followup": true,
@@ -237,21 +237,6 @@
     ],
     "uf": "MG",
     "valor_estimado": 2298710.14
-  },
-  "18291377000102-1-000155/2026": {
-    "alertado_followup": false,
-    "data_publicacao": "2026-08-17T15:03:26",
-    "encerramento_proposta": "2026-11-17T08:30:00",
-    "link": "https://pncp.gov.br/app/editais/18291377000102/2026/155",
-    "modalidade": "Concorrência - Eletrônica",
-    "objeto": "Contratação de empresa especializada em construção civil, com fornecimento de equipamentos, materiais e mão de obra necessária para execução de obras de construção e ampliação de SAA - Sistema de Abastecimento de Água, com ampliação da captação, construção e instalação de base de fundação de reservatório elevado e semienterrado, redes de adutora de água bruta e água potável e de recalque, execução em alvenaria da subestação de energia e casa de maquinas com novas estações elevatórias e barrilete, execução em concreto armado do poço de sucção, substituição de flutuantes com bombas anfíbias, para atender famílias residentes no município de Carmo do Cajuru, conforme projetos básicos, memoriais, orçamentos, planilhas e demais documentos e exigências estabelecidas no edital e seus anexos, com recursos provenientes do TERMO DE COMPROMISSO Nº 968219/2024/MCIDADES/CAIXA - PROGRAMA DE ACELERAÇÃO DO CRESCIMENTO - NOVO PAC - SELEÇÃO: 56000005579/2023 - Nº / ANO DA PROPOSTA: 027499/2024.",
-    "orgao": "MUNICIPIO DE CARMO DO CAJURU",
-    "primeira_captura": "2026-10-31",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "MG",
-    "valor_estimado": 10957650.33
   },
   "34028316000103-1-000146/2026": {
     "alertado_followup": false,
