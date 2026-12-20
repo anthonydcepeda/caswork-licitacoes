@@ -418,21 +418,6 @@
     "uf": "SP",
     "valor_estimado": 6000.0
   },
-  "50062751000100-1-000367/2026": {
-    "alertado_followup": false,
-    "data_publicacao": "2026-11-04T08:19:17",
-    "encerramento_proposta": "2026-11-19T08:00:00",
-    "link": "https://pncp.gov.br/app/editais/50062751000100/2026/367",
-    "modalidade": "Pregão - Eletrônico",
-    "objeto": "Contratação de empresa especializada para execução de cabine primária de transformação, em subestação abrigada de alvenaria, classe 15 kV, com medição em baixa tensão e entrada de energia subterrânea, abrangendo todo o trecho de entrada de energia desde o poste do ramal situado na via pública até a cabine primária interna, incluindo serviços civis e elétricos, materiais e equipamentos necessários, instalação do transformador de 300 kVA fornecido pela Administração, aterramento, comissionamento, acompanhamento junto à CPFL Paulista até a energização definitiva, emissão de laudo de aterramento, ART e documentação técnica as-built.",
-    "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO DE CAPIVARI",
-    "primeira_captura": "2026-11-09",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "SP",
-    "valor_estimado": 234262.5
-  },
   "51174001000193-1-000386/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-11-26T11:00:35",
