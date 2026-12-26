@@ -1,4 +1,19 @@
 {
+  "00043711000143-1-000001/2027": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-15T14:46:50",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/00043711000143/2027/1",
+    "modalidade": "Dispensa",
+    "objeto": "Contratação de serviços de engenharia referente a projeto executivo para a modernização da Subestação de Energia da Sede da Coordenadoria Estadual do DNOCS – CEST-PB, na Paraíba.",
+    "orgao": "DEPARTAMENTO NACIONAL DE OBRAS CONTRA AS SECAS",
+    "primeira_captura": "2026-12-26",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "PB",
+    "valor_estimado": 0.0
+  },
   "00444232000139-1-001381/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-10-22T11:47:44",
@@ -14,21 +29,6 @@
     "uf": "DF",
     "valor_estimado": 2322.0
   },
-  "00489828000155-1-000003/2027": {
-    "alertado_followup": false,
-    "data_publicacao": "2026-11-06T04:00:28",
-    "encerramento_proposta": "2026-11-23T09:00:00",
-    "link": "https://pncp.gov.br/app/editais/00489828000155/2027/3",
-    "modalidade": "Pregão - Eletrônico",
-    "objeto": "Contratação dos serviços de engenharia para manutenção em subestação de energia 1,25 MVA; 13,8 KV na Superintendência Regional de Administração na Bahia - SRA/BA, com aplicação de mão de obra, equipamentos e material necessários.",
-    "orgao": "MINISTERIO DA GESTAO E DA INOVACAO EM SERVICOS PUBLICOS",
-    "primeira_captura": "2026-11-21",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "BA",
-    "valor_estimado": 156784.74
-  },
   "00489828000155-1-000819/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-12-01T17:15:15",
@@ -43,6 +43,21 @@
     ],
     "uf": "RJ",
     "valor_estimado": 60495.32
+  },
+  "01067479000146-1-000007/2027": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-16T14:29:31",
+    "encerramento_proposta": "2027-01-05T08:00:00",
+    "link": "https://pncp.gov.br/app/editais/01067479000146/2027/7",
+    "modalidade": "Dispensa",
+    "objeto": "Prestação de serviços de engenharia para Manutenção Preventiva em Subestação Abrigada (500 kVA) e Manutenção Preventiva/Corretiva em Grupo Moto Gerador (460 kVA), do Estádio Jonas Duarte, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+    "orgao": "MUNICIPIO DE ANAPOLIS",
+    "primeira_captura": "2026-12-26",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "GO",
+    "valor_estimado": 56165.97
   },
   "01619022000105-1-000067/2026": {
     "alertado_followup": true,
@@ -237,6 +252,21 @@
     ],
     "uf": "MG",
     "valor_estimado": 2298710.14
+  },
+  "33787094000140-1-000746/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-15T20:48:06",
+    "encerramento_proposta": "2026-12-21T08:00:00",
+    "link": "https://pncp.gov.br/app/editais/33787094000140/2026/746",
+    "modalidade": "Dispensa",
+    "objeto": "Aquisição de 01 (uma) Fonte de Energia Ininterrupta do tipo Nobreak, trifásico de 20kVA, incluindo banco de baterias, entrega, instalação completa, comissionamento e testes para a Superintendência Estadual do IBGE em Alagoas.",
+    "orgao": "FUNDACAO INSTIT BRAS DE GEOGRAFIA E ESTATISTICA IBGE",
+    "primeira_captura": "2026-12-26",
+    "segmentos": [
+      "Engenharia de instalação de BESS"
+    ],
+    "uf": "AL",
+    "valor_estimado": 34410.45
   },
   "34028316000103-1-000146/2026": {
     "alertado_followup": false,
@@ -463,6 +493,21 @@
     "uf": "SP",
     "valor_estimado": 95000.0
   },
+  "51885242000140-1-001040/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-17T15:41:38",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/51885242000140/2026/1040",
+    "modalidade": "Dispensa",
+    "objeto": "Contratação de empresa de engenharia para prestação de serviços especializados de manutenção preventiva (com serviço de manutenção corretiva) em subestação de energia elétrica classe 15 kV com potência instalada de 1,5 MVA e em cabine secundária (painéis de distribuição).",
+    "orgao": "MUNICIPIO DE CAMPINAS",
+    "primeira_captura": "2026-12-26",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "SP",
+    "valor_estimado": 17380.0
+  },
   "54675103000180-1-000156/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-12-04T09:51:45",
@@ -477,21 +522,6 @@
     ],
     "uf": "SP",
     "valor_estimado": 2143.34
-  },
-  "59052316000170-1-000033/2026": {
-    "alertado_followup": false,
-    "data_publicacao": "2026-11-16T16:10:15",
-    "encerramento_proposta": "2026-11-23T17:00:00",
-    "link": "https://pncp.gov.br/app/editais/59052316000170/2026/33",
-    "modalidade": "Dispensa",
-    "objeto": "Contratação de empresa especializada para a prestação de serviços de manutenção preventiva do Transformador de Distribuição e da Cabine Primária da Câmara Municipal de Itapevi.",
-    "orgao": "ITAPEVI CAMARA MUNICIPAL",
-    "primeira_captura": "2026-11-21",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "SP",
-    "valor_estimado": 11500.0
   },
   "61993931000122-1-000011/2026": {
     "alertado_followup": true,
