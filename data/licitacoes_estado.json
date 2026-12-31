@@ -14,6 +14,21 @@
     "uf": "PB",
     "valor_estimado": 0.0
   },
+  "00394452000103-1-026679/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-29T10:08:38",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/00394452000103/2026/26679",
+    "modalidade": "Dispensa",
+    "objeto": "Contratação de empresa especializada para reparo emergencial no sistema elétrico do prédio hospitalar e da cabine primária (média/alta tensão) do HMASP, incluindo verificação da caixa de fiação e fusíveis, com fornecimento de material e emissão de ART/TRT.",
+    "orgao": "COMANDO DO EXERCITO",
+    "primeira_captura": "2026-12-31",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "SP",
+    "valor_estimado": 10330.5
+  },
   "00444232000139-1-001381/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-10-22T11:47:44",
@@ -73,6 +88,21 @@
     ],
     "uf": "GO",
     "valor_estimado": 56165.97
+  },
+  "01612817000183-1-001178/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-21T14:54:47",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/01612817000183/2026/1178",
+    "modalidade": "Dispensa",
+    "objeto": "Prestação de Serviços Técnicos Profissionais de engenharia na elaboração de Projeto Básico com memorial descritivo, planilha orçamentaria memoriais de cálculo, cronograma físico financeiro etc., para construção de subestação de energia elétrica no aterro sanitário de Vila Propicio.",
+    "orgao": "MUNICIPIO DE VILA PROPICIO",
+    "primeira_captura": "2026-12-31",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "GO",
+    "valor_estimado": 5000.0
   },
   "01619022000105-1-000067/2026": {
     "alertado_followup": true,
@@ -538,21 +568,6 @@
     "uf": "SP",
     "valor_estimado": 2143.34
   },
-  "61993931000122-1-000011/2026": {
-    "alertado_followup": true,
-    "data_publicacao": "2026-11-05T10:03:28",
-    "encerramento_proposta": "2026-11-30T08:59:00",
-    "link": "https://pncp.gov.br/app/editais/61993931000122/2026/11",
-    "modalidade": "Pregão - Eletrônico",
-    "objeto": "Contratação de empresa especializada na prestação de serviço comum de engenharia, não continuado e contratado por escopo, de manutenção da infraestrutura civil das edificações que compõem o complexo predial da Subdivisão de Ensaios Aerodinâmicos (ACE-L) do IAE, em São José dos Campos/SP, sob o regime de empreitada por preço global, sem dedicação exclusiva de mão de obra, compreendendo o fornecimento de materiais, equipamentos, ferramentas e mão de obra especializada, conforme especificações técnicas, quantitativos e demais condições constantes do Termo de Referência e do Projeto Básico, abrangendo:\na) elaboração de cinco projetos executivos (escada de marinheiro, sistema de abertura do alçapão de içamento de modelos, recuperação do reservatório enterrado, andaime para limpeza da tela interna do túnel e itens diversos);\nb) substituição da impermeabilização sobre o túnel aerodinâmico, com remoção da manta existente e aplicação de manta asfáltica de 4 mm em 1.500 m², além da impermeabilização das telhas metálicas da torre de resfriamento e da recuperação do reservatório enterrado (260 m²);\nc) implantação de sistemas metálicos de segurança operacional: nova escada de marinheiro com guarda-corpo, alçapão de içamento de modelos em chapa de aço xadrez com guarda-corpo removível e guinchos de alavanca, e sistema de andaime ancorado (144 m²) para limpeza da tela interna de 12 m x 12 m;\nd) pintura interna e externa das edificações e tratamento anticorrosivo de superfícies metálicas; e\ne) manutenções gerais, incluindo a troca da cobertura e da estrutura de sustentação da cabine primária do TA-2 (300 m²), a substituição e o reassentamento de portões e a troca de placas de forro.\nAs benfeitorias resultantes integrarão o patrimônio da União, sob jurisdição do COMAER, conforme previsto no Termo de Compromisso de Destinação de Recursos Derivados de Acordo de Não Persecução Penal firmado pela ALADA perante o Superior Tribunal de Justiça (STJ), no âmbito da Petição nº 14.023/DF e do Edital GMOF/STJ de Chamamento Público nº 2/2025.",
-    "orgao": "ALADA - EMPRESA DE PROJETOS AEROESPACIAIS DO BRASIL S.A",
-    "primeira_captura": "2026-11-21",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "DF",
-    "valor_estimado": 845572.43
-  },
   "62624580000145-1-000224/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-12-04T09:22:47",
@@ -686,6 +701,36 @@
     ],
     "uf": "SC",
     "valor_estimado": 2227860.34
+  },
+  "87896874000157-1-000388/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-30T10:25:51",
+    "encerramento_proposta": "2027-01-26T08:30:00",
+    "link": "https://pncp.gov.br/app/editais/87896874000157/2026/388",
+    "modalidade": "Concorrência - Eletrônica",
+    "objeto": "Contratacao de profissional habilitado em Engenharia Eletrica para elaboracao de anteprojeto e projeto tecnico de subestacao de energia eletrica para o Centro Social Urbano do Municipio de Alegrete RS.",
+    "orgao": "MUNICIPIO DE ALEGRETE",
+    "primeira_captura": "2026-12-31",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "RS",
+    "valor_estimado": 20000.0
+  },
+  "93845519000151-1-000301/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-22T09:36:47",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/93845519000151/2026/301",
+    "modalidade": "Dispensa",
+    "objeto": "CONTRATAÇÃO DE EMPRESA PARA CONSERTO E REFORÇO DO PORTÃO PRINCIPAL DE ACESSO AO PÁTIO DE ESTACIONAMENTO DE CAMINHÕES DO RECINTO ALFANDEGADO",
+    "orgao": "MUNICIPIO DE PORTO MAUA",
+    "primeira_captura": "2026-12-31",
+    "segmentos": [
+      "Comércio exterior / logística internacional"
+    ],
+    "uf": "RS",
+    "valor_estimado": 2410.0
   },
   "94187358000119-1-000200/2026": {
     "alertado_followup": false,
