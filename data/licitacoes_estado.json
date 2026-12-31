@@ -29,6 +29,21 @@
     "uf": "DF",
     "valor_estimado": 2322.0
   },
+  "00444232000139-1-001720/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-18T15:20:54",
+    "encerramento_proposta": null,
+    "link": "https://pncp.gov.br/app/editais/00444232000139/2026/1720",
+    "modalidade": "Dispensa",
+    "objeto": "A contratação do curso de pós-graduação lato sensu, visa capacitar empregado da IMBEL para atuação estratégica e operacional nas atividades relacionadas ao comércio exterior, marketing internacional, internacionalização de produtos de defesa e ampliação da presença institucional da Empresa em mercados internacionais.",
+    "orgao": "INDUSTRIA DE MATERIAL BELICO DO BRASIL IMBEL",
+    "primeira_captura": "2026-12-30",
+    "segmentos": [
+      "Comércio exterior / logística internacional"
+    ],
+    "uf": "DF",
+    "valor_estimado": 2322.0
+  },
   "00489828000155-1-000819/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-12-01T17:15:15",
@@ -45,7 +60,7 @@
     "valor_estimado": 60495.32
   },
   "01067479000146-1-000007/2027": {
-    "alertado_followup": false,
+    "alertado_followup": true,
     "data_publicacao": "2026-12-16T14:29:31",
     "encerramento_proposta": "2027-01-05T08:00:00",
     "link": "https://pncp.gov.br/app/editais/01067479000146/2027/7",
@@ -132,6 +147,21 @@
     ],
     "uf": "RO",
     "valor_estimado": 9600.0
+  },
+  "07616162000106-1-000006/2027": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-12-18T10:13:54",
+    "encerramento_proposta": "2027-01-08T09:29:00",
+    "link": "https://pncp.gov.br/app/editais/07616162000106/2027/6",
+    "modalidade": "Pregão - Eletrônico",
+    "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE SISTEMAS COMPLETOS DE GERAÇÃO E ARMAZENAMENTO DE ENERGIA ELÉTRICA, COMPREENDENDO SISTEMAS FOTOVOLTAICOS ON-GRID, SISTEMAS FOTOVOLTAICOS HÍBRIDOS COM ARMAZENAMENTO E CONJUNTOS BESS DESTINADOS À ADAPTAÇÃO DE SISTEMAS EXISTENTES, COM FORNECIMENTO DOS EQUIPAMENTOS, COMPONENTES E ACESSÓRIOS NECESSÁRIOS, INSTALAÇÃO, INTEGRAÇÃO, PARAMETRIZAÇÃO, TESTES, COMISSIONAMENTO, HOMOLOGAÇÃO PERANTE A DISTRIBUIDORA, QUANDO APLICÁVEL, E ENTREGA EM PLENO FUNCIONAMENTO, PARA ATENDIMENTO DAS UNIDADES DA REDE MUNICIPAL DE ENSINO DA SECRETARIA MUNICIPAL DE EDUCAÇÃO – SME DO MUNICÍPIO DE CAUCAIA.",
+    "orgao": "MUNICIPIO DE CAUCAIA",
+    "primeira_captura": "2026-12-30",
+    "segmentos": [
+      "Engenharia de instalação de BESS"
+    ],
+    "uf": "CE",
+    "valor_estimado": 30132918.76
   },
   "08299661000171-1-000005/2026": {
     "alertado_followup": false,
@@ -253,6 +283,21 @@
     "uf": "MG",
     "valor_estimado": 2298710.14
   },
+  "27108141000189-1-000027/2026": {
+    "alertado_followup": false,
+    "data_publicacao": "2026-04-30T13:44:33",
+    "encerramento_proposta": "2027-04-06T08:00:00",
+    "link": "https://pncp.gov.br/app/editais/27108141000189/2026/27",
+    "modalidade": "Concorrência - Eletrônica",
+    "objeto": "CONTRATAÇÃO DE SERVIÇOS DE ENGENHARIA PARA CONTRATAÇÃO INTEGRADA DE PROJETO E CONSTRUÇÃO DE UMA SUBESTAÇÃO DE ENERGIA ELÉTRICA CLASSE 15KV",
+    "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+    "primeira_captura": "2026-12-30",
+    "segmentos": [
+      "Equipamento de subestação / cabine primária"
+    ],
+    "uf": "ES",
+    "valor_estimado": 1369904.06
+  },
   "33787094000140-1-000746/2026": {
     "alertado_followup": false,
     "data_publicacao": "2026-12-15T20:48:06",
@@ -312,36 +357,6 @@
     ],
     "uf": "DF",
     "valor_estimado": 2039106.36
-  },
-  "34040345000190-1-000029/2026": {
-    "alertado_followup": true,
-    "data_publicacao": "2026-09-22T18:32:55",
-    "encerramento_proposta": "2026-11-26T15:00:00",
-    "link": "https://pncp.gov.br/app/editais/34040345000190/2026/29",
-    "modalidade": "Concorrência - Eletrônica",
-    "objeto": "Constitui objeto desta licitação a execução de SERVIÇOS TÉCNICOS ESPECIALIZADOS DE ENGENHARIA COM FORNECIMENTO INCLUSO DE BENS DE TECNOLOGIA INTEGRADOS, INCLUINDO RELATÓRIOS DE SERVIÇOS REALIZADOS, PROJETOS EXECUTIVOS E PARECERES COM EMISSÃO DE ART (ANOTAÇÃO DE RESPONSABILIDADE TÉCNICA), ENTREGA, MONTAGEM E COMISSIONAMENTO DOS EQUIPAMENTOS NECESSÁRIOS, BEM COMO A REALIZAÇÃO DE TESTES DE ACEITAÇÃO EM CAMPO/LOCAL JUNTO AS SUBESTAÇÕES EXISTENTES E SUAS RESPECTIVAS PARAMETRIZAÇÕES, LAUDOS TÉCNICOS E TREINAMENTO OPERACIONAL COM CERTIFICAÇÃO, VISANDO A INSTALAÇÃO E OPERAÇÃO DE SISTEMA DE ARMAZENAMENTO DE ENERGIA POR BATERIAS (BESS - BATTERY ENERGY STORAGE SYSTEM) E SERVIÇOS ESPECIALIZADOS DE ENGENHARIA PARA ELABORAÇÃO DE ESTUDOS DE EFICIÊNCIA ENERGÉTICA, COM AVALIAÇÃO POR TERMOGRAFIA E ENSAIOS NÃO DESTRUTIVOS (END), NAS DEPENDÊNCIAS DO PORTO DE NATAL/RN COM EMISSÃO DE PARECER E LAUDO TÉCNICO ASSINADO POR RESPONSÁVEL TÉCNICO.",
-    "orgao": "COMPANHIA DOCAS DO RIO GRANDE DO NORTE-CODERN",
-    "primeira_captura": "2026-10-31",
-    "segmentos": [
-      "Engenharia de instalação de BESS"
-    ],
-    "uf": "RN",
-    "valor_estimado": 0.0
-  },
-  "34593525000108-1-000044/2026": {
-    "alertado_followup": true,
-    "data_publicacao": "2026-11-10T09:03:57",
-    "encerramento_proposta": "2026-11-26T09:00:00",
-    "link": "https://pncp.gov.br/app/editais/34593525000108/2026/44",
-    "modalidade": "Pregão - Eletrônico",
-    "objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada para execução de serviços de instalação de subestação de energia elétrica com potência de 225 kva na Emef. Abraham Lincoln, incluindo o fornecimento de materiais, equipamentos, mão de obra, adequações necessárias e demais serviços indispensáveis ao pleno funcionamento do sistema, em conformidade com as normas técnicas vigentes e as exigências da concessionária de energia elétrica.",
-    "orgao": "MUNICIPIO DE MEDICILANDIA",
-    "primeira_captura": "2026-11-21",
-    "segmentos": [
-      "Equipamento de subestação / cabine primária"
-    ],
-    "uf": "PA",
-    "valor_estimado": 0.0
   },
   "42498600000171-1-004772/2026": {
     "alertado_followup": false,
@@ -554,7 +569,7 @@
     "valor_estimado": 13500.0
   },
   "62655246000159-1-000064/2026": {
-    "alertado_followup": false,
+    "alertado_followup": true,
     "data_publicacao": "2026-11-03T12:06:54",
     "encerramento_proposta": "2027-01-04T10:00:00",
     "link": "https://pncp.gov.br/app/editais/62655246000159/2026/64",
